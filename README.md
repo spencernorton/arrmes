@@ -95,11 +95,12 @@ Security issues: [private reporting](https://github.com/spencernorton/arrmes/sec
 ---
 
 <p align="center">
-  <a href="https://norvitech.com"><img alt="Part of the NorviTech Suite" src="https://norvitech.com/assets/banner.svg" width="640"></a>
+  <a href="https://norvitech.com"><img alt="Part of the NorviTech Suite — open-source apps for the Linux desktop and the self-hosted stack" src="https://norvitech.com/assets/banner.svg" width="640"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/spencernorton/helios">Helios</a> ·
+  <a href="https://github.com/spencernorton/apsis-messenger">Apsis Messenger</a> ·
   <a href="https://github.com/spencernorton/DH-Waypoint">DH-Waypoint</a> ·
   <a href="https://github.com/spencernorton/armiger">Armiger</a> ·
   <a href="https://github.com/spencernorton/arrmes">Arrmes</a> ·
@@ -111,5 +112,7 @@ Security issues: [private reporting](https://github.com/spencernorton/arrmes/sec
   <a href="https://github.com/spencernorton/norvi-os">NorviOS</a> ·
   <a href="https://github.com/spencernorton/indigo">Indigo</a> ·
   <a href="https://github.com/spencernorton/roadtrack">Road Track</a> ·
+  <a href="https://github.com/spencernorton/nighthawk-omada-shim">Nighthawk Omada Shim</a> ·
+  <a href="https://github.com/spencernorton/netgear-rs700s-firmware">Netgear RS700S Firmware</a> ·
   <a href="https://norvitech.com">norvitech.com</a>
 </p>
