@@ -57,7 +57,9 @@ jobs:
       - name: Compile CPU server without CUDA
         shell: pwsh
         run: |
-          cmake -S native-runtime -B native-runtime/build -DGGML_NATIVE=OFF -DGGML_CUDA=OFF -DGGML_OPENMP=OFF -DGGML_BLAS=OFF -DLLAMA_OPENSSL=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF -DLLAMA_BUILD_SERVER=ON
+          # No embedded web UI: the server is used as an API here, and the prebuilt UI
+          # download from the upstream bucket no longer matches this pinned revision.
+          cmake -S native-runtime -B native-runtime/build -DGGML_NATIVE=OFF -DGGML_CUDA=OFF -DGGML_OPENMP=OFF -DGGML_BLAS=OFF -DLLAMA_OPENSSL=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF -DLLAMA_BUILD_SERVER=ON -DLLAMA_USE_PREBUILT_UI=OFF
           if ($LASTEXITCODE -ne 0) { throw 'Runtime configuration failed' }
           cmake --build native-runtime/build --config Release --target llama-server --parallel 2
           if ($LASTEXITCODE -ne 0) { throw 'Runtime build failed' }
